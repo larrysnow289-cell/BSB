@@ -7,7 +7,7 @@ named bsb-update-*.json:
 Updates are merged by id, oldest message first, so applying the same message twice changes nothing.
 Needs DISCORD_BOT_TOKEN and DISCORD_FEED_CHANNEL in the environment (GitHub repository secrets).
 """
-import json, os, re, sys, datetime, urllib.request
+import json, os, re, sys, datetime, urllib.request, urllib.error
 
 API = "https://discord.com/api/v10"
 PICK_FIELDS = {"id", "sport", "market", "selection", "event", "odds", "book", "units",
@@ -21,9 +21,20 @@ SECRET = re.compile(r"discord(app)?\.com/api/webhooks|api_key|Bearer |Bot [A-Za-
 def get(url, auth=True):
     req = urllib.request.Request(url, headers={"User-Agent": "bsb-site-sync (github actions, 1.0)"})
     if auth:
-        req.add_header("Authorization", "Bot " + os.environ["DISCORD_BOT_TOKEN"])
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+        tok = os.environ["DISCORD_BOT_TOKEN"].strip()
+        if tok.lower().startswith("bot "):
+            tok = tok[4:].strip()
+        req.add_header("Authorization", "Bot " + tok)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        hint = {401: "the DISCORD_BOT_TOKEN secret is wrong or was reset; paste the current token",
+                403: "the bot can't see #site-feed; allow View Channel + Read Message History",
+                404: "the DISCORD_FEED_CHANNEL secret isn't the #site-feed channel id"}.get(e.code, "")
+        body = e.read()[:200].decode("utf-8", "replace")
+        print(f"::error::Discord returned HTTP {e.code} for {url.split('?')[0]} {hint} {body}")
+        raise SystemExit(1)
 
 
 def clean(item, fields):

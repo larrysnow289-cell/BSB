@@ -11,9 +11,9 @@ import json, os, re, sys, datetime, urllib.request, urllib.error
 
 API = "https://discord.com/api/v10"
 PICK_FIELDS = {"id", "sport", "market", "selection", "event", "odds", "book", "units",
-               "tier", "result", "final", "date", "inRecord"}
+               "tier", "result", "final", "date", "inRecord", "start"}
 RUNG_FIELDS = {"id", "ladderNo", "rung", "date", "sport", "selection", "event", "odds",
-               "book", "stake", "toPay", "result", "final"}
+               "book", "stake", "toPay", "result", "final", "start"}
 RESULTS = {"win", "loss", "push", "pending", "void"}
 SECRET = re.compile(r"discord(app)?\.com/api/webhooks|api_key|Bearer |Bot [A-Za-z0-9]", re.I)
 

@@ -49,6 +49,14 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:16px;paddi
 .lede{font-size:19px;max-width:34em;color:var(--muted);margin:22px 0 28px}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px}
 
+/* next-drop timer */
+.nextbar{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 14px;border:1px solid var(--line);background:var(--paper);border-radius:14px;font-size:14px;margin-bottom:22px}
+.nextbar .lbl{font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.nextbar .cd{font-size:18px;font-weight:600;color:var(--accent);min-width:7.5ch}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+@media (prefers-reduced-motion:no-preference){.pulse{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}}
+.live{color:var(--accent);font-weight:600}
+
 /* ticket */
 .ticket{background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:0 18px 40px -24px rgba(10,20,30,.35);transform:rotate(1.2deg)}
 .ticket header{display:flex;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:2px dashed var(--line);flex-wrap:wrap}

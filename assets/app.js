@@ -51,7 +51,7 @@ function row(p) {
   }
   const [t, c] = RES[p.result] || RES.pending;
   const tag = p.market === "parlay" ? " 🎰" : "";
-  return `<div class="row"><span class="d">${md(p.date)}</span><span class="p">${esc(p.selection)}${tag}<small>${esc(p.final || p.event)}</small></span><span>${odds(p.odds)}</span><b class="${c}">${t}</b></div>`;
+  return `<div class="row"><span class="d">${md(p.date)}</span><span class="p">${esc(p.selection)}${tag}<small>${esc(p.final || p.event)}${p.result === "pending" && p.start ? " · " + startLabel(p) : ""}</small></span><span>${odds(p.odds)}</span><b class="${c}">${t}</b></div>`;
 }
 
 function ticket(p) {
@@ -68,8 +68,54 @@ function ticket(p) {
         <div><dt>${pending ? "Stake" : "Result"}</dt><dd class="num ${pending ? "" : c}">${pending ? (p.stakeLabel || p.units + "u") : t + " " + units(profit(p))}</dd></div>
       </dl>
     </div>
-    <footer><span>${pending ? "Graded next morning" : esc(p.final || "")}</span><span class="num">#${esc(p.id)}</span></footer>
+    <footer><span>${pending ? (p.start ? startLabel(p) : "Graded next morning") : esc(p.final || "")}</span><span class="num">#${esc(p.id)}</span></footer>
   </article>`;
+}
+
+
+/* ---------- timers: next pick drop + game start countdowns ---------- */
+const DROPS = [["08:58", "Morning card"], ["13:47", "Afternoon drop"], ["18:17", "Night drop"]];
+function etOffsetMin(d) {                    // e.g. -300 in winter, -240 in summer
+  const p = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", timeZoneName: "shortOffset" }).formatToParts(d);
+  const m = (p.find(x => x.type === "timeZoneName") || {}).value?.match(/GMT([+-]\d+)(?::(\d+))?/);
+  return m ? (+m[1]) * 60 + Math.sign(+m[1] || -1) * (+(m[2] || 0)) : -300;
+}
+function etDate(d) {                          // YYYY-MM-DD in New York
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(d);
+}
+function atET(ymd, hhmm) {
+  const guess = new Date(`${ymd}T${hhmm}:00Z`);
+  return new Date(guess.getTime() - etOffsetMin(guess) * 60000);
+}
+function nextDrop(now = new Date()) {
+  for (let k = 0; k < 3; k++) {
+    const ymd = etDate(new Date(now.getTime() + k * 864e5));
+    for (const [t, name] of DROPS) { const at = atET(ymd, t); if (at > now) return { at, name, t }; }
+  }
+}
+function clock(ms) {
+  const s = Math.max(0, Math.floor(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s / 3600) % 24, m = Math.floor(s / 60) % 60, x = s % 60;
+  const pad = n => String(n).padStart(2, "0");
+  return (d ? d + "d " : "") + (d || h ? h + ":" + pad(m) : m) + ":" + pad(x);
+}
+const ampm = t => { const [h, m] = t.split(":").map(Number); return `${(h % 12) || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"} ET`; };
+function startLabel(p) {
+  if (!p.start || p.result !== "pending") return "";
+  return `<span data-start="${esc(p.start)}"></span>`;
+}
+function tick() {
+  const now = new Date();
+  document.querySelectorAll("[data-nextdrop]").forEach(el => {
+    const n = nextDrop(now);
+    el.innerHTML = `<span class="pulse" aria-hidden="true"></span><span class="lbl">Next picks drop</span><b>${n.name}</b><span class="muted">${ampm(n.t)}</span><span class="num cd">${clock(n.at - now)}</span>`;
+  });
+  document.querySelectorAll("[data-start]").forEach(el => {
+    const t = new Date(el.dataset.start);
+    if (isNaN(t)) { el.textContent = ""; return; }
+    const ms = t - now;
+    el.textContent = ms > 0 ? `Starts in ${clock(ms)}` : ms > -4 * 3600e3 ? "In progress" : "Awaiting grade";
+    el.className = ms > 0 ? "num" : "num live";
+  });
 }
 
 /* ---------- ladder ---------- */
@@ -251,5 +297,6 @@ async function ladder() {
   </details>`).join("");
 }
 
+tick(); setInterval(tick, 1000);
 const run = { home, record, ladder }[document.body.dataset.page];
-if (run) run().catch(() => document.querySelectorAll("[data-fail]").forEach(el => (el.innerHTML = '<p class="skeleton">Couldn\'t load the latest data. Refresh in a minute.</p>')));
+if (run) run().then(tick).catch(() => document.querySelectorAll("[data-fail]").forEach(el => (el.innerHTML = '<p class="skeleton">Couldn\'t load the latest data. Refresh in a minute.</p>')));

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T03:11:39+00:00",
+"updated": "2026-12-10T19:23:37+00:00",
 "picks": [
 {
 "id": "2026-10-06-ncaaf-1",
@@ -3469,8 +3469,49 @@
 "book": "DraftKings",
 "units": 1.0,
 "tier": "free",
+"result": "win",
+"date": "2026-12-09",
+"final": "Kings 6, Sharks 3"
+},
+{
+"id": "2026-12-10-nhl-1",
+"sport": "NHL",
+"market": "moneyline",
+"selection": "Senators ML",
+"event": "Golden Knights @ Senators, Thu 7:00 PM ET",
+"odds": -122,
+"book": "BetRivers",
+"units": 1,
+"tier": "free",
 "result": "pending",
-"date": "2026-12-09"
+"date": "2026-12-10"
+},
+{
+"id": "2026-12-10-nhl-2",
+"sport": "NHL",
+"market": "moneyline",
+"selection": "Blues ML",
+"event": "Blues @ Mammoth, Thu 9:00 PM ET",
+"odds": 123,
+"book": "bet365",
+"units": 1,
+"tier": "pro",
+"result": "pending",
+"date": "2026-12-10"
+},
+{
+"id": "2026-12-10-parlay-1",
+"sport": "NHL",
+"market": "parlay",
+"selection": "Senators ML + Blues ML",
+"event": "Golden Knights @ Senators + Blues @ Mammoth",
+"odds": 306,
+"book": "BetRivers + bet365",
+"units": 0.5,
+"tier": "pro",
+"result": "pending",
+"inRecord": false,
+"date": "2026-12-10"
 }
 ]
 }

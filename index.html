@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Better Sports Better · Daily picks with a public record</title>
+<meta name="claude:search" content="Home page for a daily sports picks service with a public results record. Shows today's free pick as a betting ticket, record tiles, recent results, a $100 ladder challenge, and three subscription plans. Dark navy and orange sportsbook-ticket look. Also called a picks tracker or handicapper landing page.">
+<meta name="description" content="Daily sports picks with the best price across 10 books, and a public tracker of every result, wins and losses.">
+<meta property="og:title" content="Better Sports Better · Daily picks with a public record">
+<meta property="og:description" content="Daily sports picks with the best price across 10 books, and a public tracker of every result, wins and losses.">
+<meta property="og:url" content="https://bettersportsbetter.com/">
+<meta name="theme-color" content="#13202E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2313202E'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='17' text-anchor='middle' fill='%23F0A04B'%3EBSB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+<div class="top"><div class="wrap"><nav>
+  <a class="brand" href="./">Better Sports <span>Better</span></a>
+  <div class="links">
+    <a href="./" aria-current="page">Home</a>
+    <a href="record.html">Tracker</a>
+    <a href="ladder.html">$100 Ladder</a>
+    <a href="./#plans">Plans</a>
+    <a class="btn primary sm" href="https://discord.gg/95r4ph5MW" target="_blank" rel="noopener">Join the Discord</a>
+  </div>
+</nav></div></div>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow">Daily picks · NFL · College · NBA · NHL · Soccer</div>
+    <h1>Every pick timed. <em>Every result graded.</em></h1>
+    <p class="lede">A daily card of best bets and props, posted each morning with the best price across 10 sportsbooks. Every pick lands on a public tracker before the game starts, and it's graded the next morning, losses included.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="https://whop.com/checkout/plan_vn9DvMfi2gMq2/" target="_blank" rel="noopener">Get the free card</a>
+      <a class="btn" href="record.html">See the full record</a>
+    </div>
+  </div>
+  <div id="ticket" data-fail><p class="skeleton">Loading today's pick…</p></div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">The public record</div><h2 style="margin-top:10px">We show the losses too</h2>
+      <p>Nothing gets deleted and nothing gets re-graded. On Dec 10 we raised the bar: a pick needs at least a 3% edge over the best price, and the bonus parlay is no longer counted. Both records are shown side by side.</p></div>
+      <a class="btn" href="record.html">Open the tracker</a>
+    </div>
+    <div class="tiles" id="tiles" data-fail></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <div class="sec-head" style="margin-bottom:16px"><div><div class="eyebrow">Latest</div><h2 style="margin-top:10px">Recent picks</h2></div></div>
+      <div class="receipt" id="recent" data-fail></div>
+    </div>
+    <div>
+      <div class="sec-head" style="margin-bottom:16px"><div><div class="eyebrow">For fun, not the record</div><h2 style="margin-top:10px">The $100 Ladder</h2></div></div>
+      <div id="ladder-snap" data-fail></div>
+      <p style="margin-top:16px"><a class="btn sm" href="ladder.html">Every ladder, every rung</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">Plans · billed monthly · cancel anytime</div><h2 style="margin-top:10px">Pick your seat</h2></div></div>
+    <div class="tiers">
+      <div class="tier">
+        <div class="name"><h3>Free</h3></div>
+        <div class="price num">$0<small> /mo</small></div>
+        <ul><li>The full public tracker</li><li>1–2 best bets every day</li><li>The $100 Ladder and weekly $10 lotto slips</li><li>Weekly recap</li></ul>
+        <a class="btn" href="https://whop.com/checkout/plan_vn9DvMfi2gMq2/" target="_blank" rel="noopener">Join free</a>
+      </div>
+      <div class="tier feature">
+        <div class="name"><h3>Pro</h3><span class="tag">Full card</span></div>
+        <div class="price num">$25<small> /mo</small></div>
+        <ul><li class="inc">Everything in Free</li><li>The full daily card: every best bet and prop</li><li>10-book odds board with best prices</li><li>Weather and injury notes</li><li>All 19 weekly $10 slips</li></ul>
+        <a class="btn primary" href="https://whop.com/checkout/plan_Kx6mkVWEU7FHg/" target="_blank" rel="noopener">Join Pro</a>
+      </div>
+      <div class="tier">
+        <div class="name"><h3>VIP</h3></div>
+        <div class="price num">$50<small> /mo</small></div>
+        <ul><li class="inc">Everything in Pro</li><li>Private Discord channel</li><li>Line-move alerts</li><li>Late plays after the morning card</li></ul>
+        <a class="btn" href="https://whop.com/checkout/plan_rTfWXZr8Kg59L/" target="_blank" rel="noopener">Join VIP</a>
+      </div>
+    </div>
+    <div class="callout">
+      <p><b>Checkout runs on Whop.</b> Apple Pay, Google Pay and cards. Paid plans renew monthly until you cancel, and you keep access through the month you paid for.</p>
+      <a class="btn" href="https://discord.gg/95r4ph5MW" target="_blank" rel="noopener">Join the Discord</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">Questions</div><h2 style="margin-top:10px">Before you join</h2></div></div>
+    <div class="faq">
+      <details><summary>How is a pick chosen?</summary><p>We estimate each side's real chance of winning from injuries, matchups, rest and weather, remove the sportsbook's cut from the market price, and post only when the best available price beats our number by at least 3%.</p></details>
+      <details><summary>Why is the all-time record negative?</summary><p>Because we publish everything. Our early cards included a daily parlay and thinner edges. We changed the rules on Dec 10 and show that record separately, without hiding the old one.</p></details>
+      <details><summary>Are picks guaranteed?</summary><p>No. Nothing in sports betting is. That's why every result is public.</p></details>
+      <details><summary>What's a unit?</summary><p>Your standard bet size. Most picks are 1u. We only go to 2u at a 5%+ edge.</p></details>
+      <details><summary>What is the $100 Ladder?</summary><p>An entertainment challenge: $100 on one pick, and every win rolls the whole payout into the next day's pick until it loses. It's not part of the record.</p></details>
+      <details><summary>Do you take bets?</summary><p>No. We publish analysis. You decide what to bet, where, and how much, at a legal sportsbook in your state.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <p><b>Better Sports Better</b> · For entertainment and informational purposes only. No pick is guaranteed. Past results don't predict future results. Bet only what you can afford to lose. Must be 21+ and in a state where sports betting is legal. We don't take bets or hold money. Gambling problem? Call or text <a href="tel:18004264237">1-800-GAMBLER</a>.</p>
+  <p class="updated" data-updated></p>
+</div></footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

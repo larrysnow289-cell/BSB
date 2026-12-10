@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The $100 Ladder · Better Sports Better</title>
+<meta name="claude:search" content="A $100 ladder challenge tracker where each winning bet rolls into the next. Shows the live rung as a ticket, summary tiles and an expandable history of every ladder and rung.">
+<meta name="description" content="$100 on one pick, every win rolls into the next. Every ladder and every rung, tracked.">
+<meta property="og:title" content="The $100 Ladder · Better Sports Better">
+<meta property="og:description" content="$100 on one pick, every win rolls into the next. Every ladder and every rung, tracked.">
+<meta property="og:url" content="https://bettersportsbetter.com/ladder.html">
+<meta name="theme-color" content="#13202E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2313202E'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='17' text-anchor='middle' fill='%23F0A04B'%3EBSB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="ladder">
+<div class="top"><div class="wrap"><nav>
+  <a class="brand" href="./">Better Sports <span>Better</span></a>
+  <div class="links">
+    <a href="./">Home</a>
+    <a href="record.html">Tracker</a>
+    <a href="ladder.html" aria-current="page">$100 Ladder</a>
+    <a href="./#plans">Plans</a>
+    <a class="btn primary sm" href="https://discord.gg/95r4ph5MW" target="_blank" rel="noopener">Join the Discord</a>
+  </div>
+</nav></div></div>
+
+<main>
+<section style="border-top:0">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">Entertainment · not part of the record</div>
+      <h1 style="font-size:clamp(40px,7vw,72px);text-transform:uppercase;margin-top:10px">The $100 Ladder</h1>
+      <p class="lede" style="margin-bottom:0">$100 goes on one pick. Every win rolls the full payout into the next day's pick. One loss ends the ladder and the next one starts again at $100. It's a long shot by design, so it's tracked separately from the model's record.</p>
+    </div>
+    <div id="current" data-fail><p class="skeleton">Loading the ladder…</p></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="tiles" id="tiles" data-fail></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="eyebrow">History</div><h2 style="margin:10px 0 18px">Every ladder, every rung</h2>
+    <div class="ladder-list" id="history" data-fail></div>
+  </div>
+</section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <p><b>Better Sports Better</b> · For entertainment and informational purposes only. No pick is guaranteed. Past results don't predict future results. Bet only what you can afford to lose. Must be 21+ and in a state where sports betting is legal. We don't take bets or hold money. Gambling problem? Call or text <a href="tel:18004264237">1-800-GAMBLER</a>.</p>
+  <p class="updated" data-updated></p>
+</div></footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

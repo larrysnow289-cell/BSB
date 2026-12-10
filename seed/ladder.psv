@@ -1,0 +1,39 @@
+id|ladderNo|rung|date|sport|selection|event|odds|book|stake|toPay|result|final
+L1-R1|1|1|2026-11-02|NFL|Bears/Seahawks Under 46.5|Bears @ Seahawks|-110|Consensus|100|190.91|loss|Bears 34, Seahawks 17
+L2-R1|2|1|2026-11-03|Soccer|Bayern/Atlético Under 3.5 goals|Bayern @ Atlético (UCL)|-135|DraftKings|100|174.07|win|Bayern 2, Atlético 0
+L2-R2|2|2|2026-11-04|NBA|Grizzlies -6.5|Pacers @ Grizzlies|-112|bet365|174.07|329.49|loss|Pacers 107, Grizzlies 103
+L3-R1|3|1|2026-11-05|NHL|Canadiens ML|Mammoth @ Canadiens|105|Caesars|100|205|win|Canadiens 5, Mammoth 4 OT
+L3-R2|3|2|2026-11-06|NBA|Timberwolves -4.5|Timberwolves @ Pelicans|-105|BetMGM|205|400.24|win|Timberwolves 115, Pelicans 109
+L3-R3|3|3|2026-11-07|NCAAF|Kentucky +6|Kentucky @ Tennessee|-110|BetMGM|400.24|764.09|loss|Tennessee 34, Kentucky 6
+L4-R1|4|1|2026-11-08|NBA|Pelicans ML|Pelicans @ Clippers|-116|FanDuel|100|186.21|loss|Clippers 139, Pelicans 123
+L5-R1|5|1|2026-11-09|NBA|Hawks ML|Lakers @ Hawks|105|theScore Bet|100|205|loss|Lakers 124, Hawks 114
+L6-R1|6|1|2026-11-10|NBA|Thunder -1.5|Thunder @ Trail Blazers|-113|bet365|100|188.5|loss|Trail Blazers 123, Thunder 103
+L7-R1|7|1|2026-11-11|NBA|Celtics -6.5|Celtics @ Raptors|-108|FanDuel|100|192.59|loss|Celtics 98, Raptors 93
+L8-R1|8|1|2026-11-12|NFL|Commanders/Giants Under 40.5|Commanders @ Giants|-102|DraftKings|100|198.04|loss|Commanders 24, Giants 21
+L9-R1|9|1|2026-11-13|NHL|Rangers -1.5|Rangers @ Canucks|118|bet365|100|218|win|Rangers 5, Canucks 1
+L9-R2|9|2|2026-11-14|NBA|Pistons -4.5|Pistons @ Heat|-114|bet365|218|409.23|loss|Heat 137, Pistons 117
+L10-R1|10|1|2026-11-15|NBA|Knicks -4.5|Knicks @ Raptors|-105|BetMGM|100|195.24|loss|Knicks 112, Raptors 108 OT
+L11-R1|11|1|2026-11-16|NFL|Chargers/Ravens Under 39|Chargers @ Ravens|-110|BetMGM|100|190.91|loss|Chargers 23, Ravens 20
+L12-R1|12|1|2026-11-17|NHL|Senators ML|Senators @ Jets|-129|bet365|100|177.52|win|Senators 2, Jets 1
+L12-R2|12|2|2026-11-18|NBA|Pelicans +7.5|Pistons @ Pelicans|-115|bet365|177.52|331.89|loss|Pistons 122, Pelicans 109
+L13-R1|13|1|2026-11-19|NBA|Jalen Brunson Over 26.5 points|Knicks @ Timberwolves|-106|DraftKings|100|194.34|loss|Brunson 21 pts
+L14-R1|14|1|2026-11-20|NBA|Pistons -7.5|Raptors @ Pistons|-104|DraftKings|100|196.15|loss|Raptors 105, Pistons 102
+L15-R1|15|1|2026-11-21|NCAAF|Indiana/Washington Under 44.5|Indiana @ Washington|-115|theScore Bet|100|186.96|loss|Washington 27, Indiana 24 OT
+L16-R1|16|1|2026-11-22|NFL|Dolphins/Bills Under 44.5|Dolphins @ Bills|-105|DraftKings|100|195.24|win|Bills 26, Dolphins 9
+L16-R2|16|2|2026-11-23|NBA|Grizzlies ML|Grizzlies @ Hornets|-164|FanDuel|195.24|314.29|win|Grizzlies 117, Hornets 111
+L16-R3|16|3|2026-11-24|NBA|Pistons -2.5|Pistons @ Magic|100|BetRivers|314.29|628.58|win|Pistons 104, Magic 86
+L16-R4|16|4|2026-11-25|NBA|Shai Gilgeous-Alexander Over 32.5 points|Timberwolves @ Thunder|-105|BetMGM|628.58|1227.23|loss|SGA 32 pts
+L17-R1|17|1|2026-11-26|NFL|Chiefs/Bills Under 46|Chiefs @ Bills|-110|BetMGM|100|190.91|win|Bills 13, Chiefs 10
+L17-R2|17|2|2026-11-27|NFL|Broncos/Steelers Under 36.5|Broncos @ Steelers|-101|DraftKings|190.91|379.93|win|Steelers 27, Broncos 5
+L17-R3|17|3|2026-11-28|NCAAF|Michigan/Ohio State Under 36.5|Michigan @ Ohio State|-102|DraftKings|379.93|752.41|loss|Ohio State 45, Michigan 0
+L18-R1|18|1|2026-11-29|NFL|Raiders/Browns Under 38.5|Raiders @ Browns|-106|FanDuel|100|194.34|win|Raiders 16, Browns 13
+L18-R2|18|2|2026-11-30|NFL|Baker Mayfield Under 1.5 passing TDs|Panthers @ Buccaneers|-130|FanDuel|194.34|343.83|win|Mayfield 1 TD
+L18-R3|18|3|2026-12-01|NHL|Flames/Red Wings Under 5.5|Flames @ Red Wings|-102|BetMGM|343.83|680.92|win|Flames 3, Red Wings 1
+L18-R4|18|4|2026-12-02|NHL|Jets/Mammoth Over 6.5|Jets @ Mammoth|110|DraftKings|680.92|1429.93|win|Mammoth 6, Jets 5 SO
+L18-R5|18|5|2026-12-03|NHL|Avalanche/Red Wings Under 5.5|Avalanche @ Red Wings|112|bet365|1429.93|3031.45|win|Avalanche 4, Red Wings 0
+L18-R6|18|6|2026-12-04|NCAAF|San Diego State/Boise State Under 57.5|SDSU @ Boise State|-107|Caesars|3031.45|5864.58|win|Boise State 28, SDSU 17
+L18-R7|18|7|2026-12-05|NCAAF|Toledo/Buffalo Under 49.5|Toledo vs Buffalo|-110|BetMGM|5864.58|11196.02|win|Toledo 17, Buffalo 16
+L18-R8|18|8|2026-12-06|NFL|Bengals/Browns Under 39.5|Bengals @ Browns|-103|DraftKings|11196.02|22065.94|win|Browns 27, Bengals 10
+L18-R9|18|9|2026-12-07|NFL|Jaxon Smith-Njigba Over 112.5 receiving yards|Cowboys @ Seahawks|-113|DraftKings|22065.94|41593.32|loss|JSN 32 yds
+L19-R1|19|1|2026-12-08|NBA|Victor Wembanyama Over 30.5 points|Spurs @ Grizzlies|-106|DraftKings|100|194.34|win|Wembanyama 35 pts
+L19-R2|19|2|2026-12-09|NHL|Kings -1.5|Sharks @ Kings|124|DraftKings|194.34|435.32|pending|

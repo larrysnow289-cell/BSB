@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The record · Better Sports Better</title>
+<meta name="claude:search" content="Public record of every sports pick since October 2026. Stat tiles, a running units line chart, a by-sport table and a searchable, filterable ledger of picks with odds, book, stake and result. Looks like a sportsbook receipt.">
+<meta name="description" content="Every pick since Oct 6, 2026, with price, book, units and result. Nothing deleted.">
+<meta property="og:title" content="The record · Better Sports Better">
+<meta property="og:description" content="Every pick since Oct 6, 2026, with price, book, units and result. Nothing deleted.">
+<meta property="og:url" content="https://bettersportsbetter.com/record.html">
+<meta name="theme-color" content="#13202E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2313202E'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='17' text-anchor='middle' fill='%23F0A04B'%3EBSB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="record">
+<div class="top"><div class="wrap"><nav>
+  <a class="brand" href="./">Better Sports <span>Better</span></a>
+  <div class="links">
+    <a href="./">Home</a>
+    <a href="record.html" aria-current="page">Tracker</a>
+    <a href="ladder.html">$100 Ladder</a>
+    <a href="./#plans">Plans</a>
+    <a class="btn primary sm" href="https://discord.gg/95r4ph5MW" target="_blank" rel="noopener">Join the Discord</a>
+  </div>
+</nav></div></div>
+
+<main>
+<section style="border-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">Tracker · every pick since Oct 6, 2026</div><h1 style="font-size:clamp(40px,7vw,72px);text-transform:uppercase;margin-top:10px">The record</h1>
+    <p>Logged with its price, book and units before the game starts, then graded against the final score. Pro and VIP picks show here as soon as they're graded.</p></div></div>
+    <div class="tiles" id="tiles" data-fail></div>
+    <div class="chart" id="chart" style="margin-top:20px"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">By sport</div><h2 style="margin:10px 0 18px">Where it's coming from</h2>
+      <div class="tbl-wrap" id="by-sport"></div>
+    </div>
+    <div>
+      <div class="eyebrow">How we grade</div><h2 style="margin:10px 0 18px">The rules</h2>
+      <div class="receipt" style="font-family:var(--body);font-size:15px;padding:16px 20px;display:grid;gap:10px">
+        <p>Units are won or lost at the posted price, at the book named on the pick.</p>
+        <p>Pushes and voids return the stake and don't count as wins or losses.</p>
+        <p>From Dec 10, a pick needs at least a 3% edge to be posted. Bonus parlays (🎰) are entertainment and don't count.</p>
+        <p>Nothing is ever deleted or re-graded after the fact.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Every pick</div><h2 style="margin:10px 0 18px">Search the ledger</h2>
+    <div class="filters">
+      <input id="f-q" type="search" placeholder="Search a team or player" aria-label="Search picks">
+      <select id="f-sport" aria-label="Sport"><option value="">All sports</option></select>
+      <select id="f-month" aria-label="Month"><option value="">All months</option></select>
+      <select id="f-tier" aria-label="Tier"><option value="">All tiers</option><option value="free">Free</option><option value="pro">Pro</option><option value="vip">VIP</option></select>
+      <div class="seg" id="f-result" role="group" aria-label="Result">
+        <button data-v="all" aria-pressed="true">All</button><button data-v="win" aria-pressed="false">Wins</button><button data-v="loss" aria-pressed="false">Losses</button><button data-v="pending" aria-pressed="false">Pending</button>
+      </div>
+    </div>
+    <p class="muted" id="f-sum" style="font-size:14px;margin-bottom:10px"></p>
+    <div class="tbl-wrap" data-fail>
+      <table id="picks"><thead><tr><th>Date</th><th>Sport</th><th>Pick</th><th class="r">Odds</th><th>Book</th><th class="r">Stake</th><th class="r">Result</th><th class="r">Units</th></tr></thead><tbody></tbody></table>
+    </div>
+    <div class="more"><button class="btn sm" id="more">Show more</button></div>
+  </div>
+</section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <p><b>Better Sports Better</b> · For entertainment and informational purposes only. No pick is guaranteed. Past results don't predict future results. Bet only what you can afford to lose. Must be 21+ and in a state where sports betting is legal. We don't take bets or hold money. Gambling problem? Call or text <a href="tel:18004264237">1-800-GAMBLER</a>.</p>
+  <p class="updated" data-updated></p>
+</div></footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+id|sport|market|selection|event|odds|book|units|tier|result|final
+2026-10-06-ncaaf-1|NCAAF|total|Under 49.5|Southern Miss @ Troy|-110|DraftKings|1|free|loss|Troy 55, Southern Miss 34
+2026-10-07-mlb-1|MLB|total|Rays/Yankees Under 7|Rays @ Yankees, ALDS G3|105|BetMGM|1|free|push|Rays 4, Yankees 3
+2026-10-07-mlb-2|MLB|moneyline|Dodgers ML|Dodgers @ Braves, NLDS G4|-140|theScore Bet|1|pro|win|Dodgers 4, Braves 1
+2026-10-07-mlb-3|MLB|prop|Tyler Glasnow Over 6.5 strikeouts|Dodgers @ Braves, NLDS G4|-111|SBR quote|1|pro|loss|Glasnow 5 K
+2026-10-07-nhl-1|NHL|moneyline|Avalanche ML|Avalanche @ Jets|-180|Hard Rock Bet|1|pro|loss|Jets 3, Avalanche 2
+2026-10-07-parlay-1|MLB/NHL|parlay|Dodgers ML + Avalanche ML|Dodgers @ Braves + Avalanche @ Jets|167|theScore + Hard Rock|0.5|pro|loss|1 of 2 legs
+2026-10-08-mlb-1|MLB|moneyline|Guardians ML|Guardians @ White Sox, ALDS G4|-112|Caesars|1|free|win|Guardians 9, White Sox 5
+2026-10-10-mlb-1|MLB|prop|Sean Burke Over 3.5 strikeouts|White Sox @ Guardians, ALDS G5|-147|DraftKings|1|pro|win|Burke 4 K
+2026-10-10-nhl-1|NHL|moneyline|Bruins ML|Flyers @ Bruins|-135|DraftKings|1|free|win|Bruins 5, Flyers 1
+2026-10-10-nhl-2|NHL|total|Lightning/Islanders Under 5.5|Lightning @ Islanders|-105|FanDuel|1|free|loss|Lightning 5, Islanders 3
+2026-10-10-nhl-3|NHL|moneyline|Islanders ML|Lightning @ Islanders|145|BetMGM|1|pro|loss|Lightning 5, Islanders 3
+2026-10-10-parlay-1|NHL|parlay|Bruins ML + Lightning/Islanders Under 5.5|Flyers @ Bruins + Lightning @ Islanders|235|DraftKings|0.5|pro|loss|1 of 2 legs
+2026-10-11-nfl-1|NFL|total|Giants/Commanders Under 41.5|Giants @ Commanders|-108|BetMGM|1|free|loss|27-27 OT (54)
+2026-10-11-nfl-2|NFL|total|Colts/Steelers Under 43.5|Colts @ Steelers|-110|BetMGM|1|free|loss|Steelers 34, Colts 22
+2026-10-11-nfl-3|NFL|prop|Jaylen Warren Over 70.5 rushing yards|Colts @ Steelers|-110|DraftKings|1|pro|win|Warren 101 yds
+2026-10-11-nfl-4|NFL|prop|Jayden Daniels Over 31.5 rushing yards|Giants @ Commanders|-115|BetMGM|1|pro|win|Daniels 103 yds
+2026-10-11-nhl-1|NHL|spread|Rangers -1.5|Canucks @ Rangers|102|FanDuel|1|pro|win|Rangers 6, Canucks 2
+2026-10-11-parlay-1|NFL|parlay|Giants/Commanders Under 41.5 + Colts/Steelers Under 43.5|Giants @ Commanders + Colts @ Steelers|268|BetMGM|0.5|pro|loss|0 of 2 legs
+2026-10-12-nfl-1|NFL|prop|Josh Allen anytime TD|Bills @ Rams|-115|DraftKings|1|free|win|Allen rush TD
+2026-10-13-mlb-1|MLB|total|Guardians/Rays Under 7|Guardians @ Rays, ALCS G2|-117|DraftKings|1|free|win|Rays 3, Guardians 1
+2026-10-13-mlb-2|MLB|prop|Freddy Peralta Over 13.5 outs|Guardians @ Rays, ALCS G2|-129|DraftKings|1|pro|win|Peralta 18 outs
+2026-10-13-nhl-1|NHL|moneyline|Predators ML|Golden Knights @ Predators|106|bet365|1|free|loss|Golden Knights 5, Predators 2
+2026-10-13-nhl-2|NHL|moneyline|Blue Jackets ML|Panthers @ Blue Jackets|-122|bet365|1|pro|loss|Panthers 7, Blue Jackets 3
+2026-10-13-nhl-3|NHL|total|Canucks/Islanders Over 6.5|Canucks @ Islanders|110|DraftKings|1|pro|loss|Islanders 3, Canucks 2
+2026-10-13-nhl-4|NHL|moneyline|Jets ML|Wild @ Jets|-108|Caesars|1|vip|win|Jets 5, Wild 2
+2026-10-13-parlay-1|NHL|parlay|Predators ML + Blue Jackets ML|Golden Knights @ Predators + Panthers @ Blue Jackets|275|bet365|0.5|pro|loss|0 of 2 legs
+2026-10-14-mlb-1|MLB|total|Brewers/Dodgers Under 7.5|Brewers @ Dodgers, NLCS G3|-114|DraftKings|1|free|loss|Brewers 6, Dodgers 2
+2026-10-14-nhl-1|NHL|moneyline|Capitals ML|Canadiens @ Capitals|-124|BetRivers|1|pro|win|Capitals 5, Canadiens 4
+2026-10-14-parlay-1|MLB/NHL|parlay|Brewers/Dodgers Under 7.5 + Capitals ML|Brewers @ Dodgers + Canadiens @ Capitals|239|DraftKings + BetRivers|0.5|pro|loss|1 of 2 legs
+2026-10-15-nfl-1|NFL|prop|Bo Nix Under 202.5 passing yards|Seahawks @ Broncos|-112|DraftKings|1|pro|win|Nix 107 yds
+2026-10-15-nfl-2|NFL|prop|Jaxon Smith-Njigba Over 91.5 receiving yards|Seahawks @ Broncos|-110|DraftKings|1|pro|win|JSN 134 yds
+2026-10-15-nhl-1|NHL|moneyline|Red Wings ML|Flyers @ Red Wings|-135|theScore Bet|1|free|win|Red Wings 2, Flyers 1
+2026-10-15-nhl-2|NHL|moneyline|Rangers ML|Rangers @ Devils|123|bet365|1|pro|loss|Devils 7, Rangers 1
+2026-10-15-parlay-1|Multi|parlay|Red Wings ML + Bo Nix Under 202.5 pass yds|Flyers @ Red Wings + Seahawks @ Broncos|229|theScore + DraftKings|0.5|pro|win|2 of 2 legs
+2026-10-16-nhl-1|NHL|moneyline|Bruins ML|Bruins @ Ducks|-110|BetRivers|1|free|win|Bruins 4, Ducks 2
+2026-10-17-mlb-1|MLB|total|Rays/Guardians Under 6.5|Rays @ Guardians, ALCS G4|102|BetRivers|1|free|loss|Rays 7, Guardians 3
+2026-10-17-ncaaf-1|NCAAF|moneyline|Indiana ML|Ohio State @ Indiana|136|DraftKings|1|pro|loss|Ohio State 19, Indiana 15
+2026-10-17-parlay-1|Multi|parlay|Rays/Guardians Under 6.5 + Indiana ML|Ohio State @ Indiana + Rays @ Guardians|365|BetRivers|0.5|pro|loss|Indiana leg lost
+2026-10-18-mlb-1|MLB|total|Rays/Guardians Under 6.5|Rays @ Guardians, ALCS G5|-110|FanDuel|1|pro|win|Rays 3, Guardians 1
+2026-10-18-nfl-1|NFL|total|Steelers/Buccaneers Under 39|Steelers @ Buccaneers|-110|BetMGM|1|pro|loss|Steelers 26, Buccaneers 19 OT
+2026-10-18-nhl-1|NHL|moneyline|Wild ML|Blue Jackets @ Wild|-185|BetMGM|1|free|win|Wild 2, Blue Jackets 1
+2026-10-18-parlay-1|Multi|parlay|Wild ML + Steelers/Buccaneers Under 39|Steelers @ Buccaneers + Blue Jackets @ Wild|194|BetMGM|0.5|pro|loss|Under leg lost
+2026-10-19-mlb-1|MLB|total|Guardians/Rays Under 6.5|Guardians @ Rays, ALCS G6|-105|BetMGM|1|free|loss|Rays 7, Guardians 3
+2026-10-19-mlb-2|MLB|prop|Freddy Peralta Over 14.5 outs|Guardians @ Rays, ALCS G6|105|DraftKings|1|pro|win|Peralta 16 outs
+2026-10-20-nhl-1|NHL|moneyline|Capitals ML|Kings @ Capitals|-155|DraftKings|1|free|loss|Kings 5, Capitals 2
+2026-10-20-nhl-2|NHL|moneyline|Islanders ML|Ducks @ Islanders|-150|BetMGM|1|pro|win|Islanders 3, Ducks 2
+2026-10-20-nhl-3|NHL|moneyline|Wild ML|Wild @ Oilers|118|BetRivers|1|pro|loss|Oilers 4, Wild 3 OT
+2026-10-20-nhl-4|NHL|prop|Matt Boldy Over 3.5 shots on goal|Wild @ Oilers|-118|FanDuel|1|pro|loss|Boldy 3 SOG
+2026-10-20-parlay-1|NHL|parlay|Capitals ML + Islanders ML|Kings @ Capitals + Ducks @ Islanders|171|DraftKings|0.5|pro|loss|1 of 2 legs
+2026-10-21-nhl-1|NHL|total|Flyers/Sabres Under 5.5|Flyers @ Sabres|120|theScore Bet|1|free|win|Flyers 3, Sabres 1
+2026-10-21-nhl-2|NHL|prop|Brady Tkachuk Over 3.5 shots on goal|Panthers @ Senators|-100|FanDuel|1|pro|loss|Tkachuk 3 SOG
+2026-10-22-nhl-1|NHL|moneyline|Hurricanes ML|Hurricanes @ Oilers|-114|BetRivers|1|free|loss|Oilers 6, Hurricanes 5 SO
+2026-10-22-nhl-2|NHL|moneyline|Islanders ML|Kings @ Islanders|-115|DraftKings|1|pro|loss|Kings 3, Islanders 2
+2026-10-22-parlay-1|NHL|parlay|Hurricanes ML + Islanders ML|Hurricanes @ Oilers + Kings @ Islanders|251|BetRivers + DraftKings|0.5|pro|loss|0 of 2 legs
+2026-10-23-mlb-1|MLB|total|Rays/Brewers Under 6.5|Rays @ Brewers, World Series G1|-105|Fanatics|1|free|win|Brewers 3, Rays 2
+2026-10-24-mlb-1|MLB|moneyline|Rays ML|Rays @ Brewers, World Series G2|112|BetRivers|1|free|loss|Brewers 5, Rays 4
+2026-10-25-nfl-1|NFL|total|Broncos/Cardinals Under 43.5|Broncos @ Cardinals|-110|bet365|1|free|loss|Broncos 30, Cardinals 16
+2026-10-26-nfl-1|NFL|prop|CeeDee Lamb Over 78.5 receiving yards|Cowboys @ Eagles|-114|FanDuel|1|pro|loss|Lamb 74 yds
+2026-10-26-nhl-1|NHL|moneyline|Flames ML|Maple Leafs @ Flames|135|theScore Bet|1|free|win|Flames 5, Maple Leafs 2
+2026-10-26-nhl-2|NHL|moneyline|Rangers ML|Kings @ Rangers|-130|Fanatics|1|pro|loss|Kings 6, Rangers 3
+2026-10-26-parlay-1|NHL|parlay|Flames ML + Rangers ML|Maple Leafs @ Flames + Kings @ Rangers|316|theScore + Fanatics|0.5|pro|loss|1 of 2 legs
+2026-10-27-nba-1|NBA|spread|Pistons +3.5|Pistons @ Knicks|-102|BetMGM|1|pro|loss|Knicks 111, Pistons 97
+2026-10-27-nhl-1|NHL|moneyline|Jets ML|Panthers @ Jets|114|FanDuel|1|free|loss|Panthers 5, Jets 1
+2026-10-27-parlay-1|Multi|parlay|Jets ML + Pistons +3.5|Panthers @ Jets + Pistons @ Knicks|324|FanDuel + BetMGM|0.5|pro|loss|0 of 2 legs
+2026-10-28-nba-1|NBA|total|Knicks/Bulls Under 234.5|Knicks @ Bulls|-108|bet365|1|free|loss|Knicks 133, Bulls 127
+2026-10-28-nba-2|NBA|prop|Cade Cunningham Under 24.5 points|Hornets @ Pistons|-110|bet365|1|pro|loss|Cunningham 30 pts
+2026-10-28-nhl-1|NHL|total|Flames/Oilers Over 6.5|Flames @ Oilers|-112|DraftKings|1|pro|loss|Oilers 4, Flames 0
+2026-10-28-nhl-2|NHL|total|Flyers/Capitals Under 6.5|Flyers @ Capitals|-120|BetMGM|1|pro|loss|Capitals 5, Flyers 2
+2026-10-28-parlay-1|Multi|parlay|Knicks/Bulls Under 234.5 + Flames/Oilers Over 6.5|Knicks @ Bulls + Flames @ Oilers|265|bet365 + DraftKings|0.5|pro|loss|0 of 2 legs
+2026-10-29-nfl-1|NFL|spread|Panthers +3.5|Panthers @ Packers|-104|Caesars|1|free|loss|Packers 27, Panthers 19
+2026-11-01-nfl-1|NFL|total|Titans/Bengals Under 46.5|Titans @ Bengals|-113|Covers best|1|pro|loss|Bengals 43, Titans 36 OT
+2026-11-01-nhl-1|NHL|moneyline|Hurricanes ML|Jets @ Hurricanes|-265|DraftKings|1|free|win|Hurricanes 7, Jets 0
+2026-11-01-parlay-1|Multi|parlay|Hurricanes ML + Titans/Bengals Under 46.5|Jets @ Hurricanes + Titans @ Bengals|160|DraftKings|0.5|pro|loss|1 of 2 legs
+2026-11-02-nfl-1|NFL|total|Bears/Seahawks Under 46.5|Bears @ Seahawks|-106|FanDuel|1|free|loss|Bears 34, Seahawks 17
+2026-11-03-nhl-1|NHL|moneyline|Canadiens ML|Jets @ Canadiens|-192|DraftKings|1|pro|loss|Jets 5, Canadiens 4 OT
+2026-11-03-ucl-1|Soccer|total|Bayern/Atlético Under 3.5 goals|Bayern @ Atlético (UCL)|-135|DraftKings|1|free|win|Bayern 2, Atlético 0
+2026-11-04-nba-1|NBA|spread|Grizzlies -6.5|Pacers @ Grizzlies|-112|bet365|1|free|loss|Pacers 107, Grizzlies 103
+2026-11-04-nba-2|NBA|spread|Blazers -2.5|Trail Blazers @ Suns|-118|DraftKings|1|free|win|Trail Blazers 132, Suns 119
+2026-11-04-nba-3|NBA|spread|Pistons -2.5|76ers @ Pistons|-109|DraftKings|1|pro|loss|76ers 112, Pistons 106
+2026-11-04-nba-4|NBA|prop|Jonathan Kuminga Under 14.5 points|Timberwolves @ Rockets|-112|DraftKings|1|pro|loss|Kuminga 16 pts
+2026-11-04-nba-5|NBA|prop|Nikola Jokic Under 24.5 points|Raptors @ Nuggets|-102|FanDuel|1|pro|loss|Jokic 32 pts
+2026-11-04-parlay-1|NBA|parlay|Grizzlies -6.5 + Blazers -2.5|Pacers @ Grizzlies + Blazers @ Suns|248|DraftKings|0.5|pro|loss|1 of 2 legs
+2026-11-05-nba-1|NBA|spread|Heat +7.5|Heat @ Warriors|-110|BetMGM|1|free|loss|Warriors 120, Heat 100
+2026-11-05-nba-2|NBA|total|Magic/Suns Over 223.5|Magic @ Suns|-106|DraftKings|1|pro|loss|Suns 117, Magic 104
+2026-11-05-nba-3|NBA|prop|Stephen Curry Over 27.5 points|Heat @ Warriors|-112|FanDuel|1|pro|win|Curry 29 pts
+2026-11-05-nba-4|NBA|prop|Franz Wagner Under 35.5 pts+reb+ast|Magic @ Suns|-104|FanDuel|1|pro|loss|Wagner 38 PRA
+2026-11-05-nhl-1|NHL|moneyline|Canadiens ML|Mammoth @ Canadiens|105|Caesars|1|free|win|Canadiens 5, Mammoth 4 OT
+2026-11-05-parlay-1|Multi|parlay|Heat +7.5 + Canadiens ML|Mammoth @ Canadiens + Heat @ Warriors|291|BetMGM + Caesars|0.5|pro|loss|1 of 2 legs
+2026-11-06-nba-1|NBA|spread|Timberwolves -4.5|Timberwolves @ Pelicans|-105|BetMGM|1|free|win|Timberwolves 115, Pelicans 109
+2026-11-06-nba-2|NBA|spread|Grizzlies +4.5|Thunder @ Grizzlies|-114|FanDuel|1|pro|loss|Thunder 128, Grizzlies 97
+2026-11-06-nba-3|NBA|spread|Mavericks -7.5|Jazz @ Mavericks|-105|Caesars|1|pro|win|Mavericks 112, Jazz 100
+2026-11-06-nba-4|NBA|prop|Jaylen Brown Over 3.5 assists|76ers @ Cavaliers|100|BetRivers|1|pro|win|Brown 5 ast
+2026-11-06-nba-5|NBA|prop|Walker Kessler Over 10.5 rebounds|Trail Blazers @ Lakers|106|FanDuel|1|pro|win|Kessler 12 reb
+2026-11-06-nba-6|NBA|prop|Victor Wembanyama Under 12.5 rebounds|Spurs @ Kings|-105|Fanatics|1|pro|loss|Wembanyama 14 reb
+2026-11-06-parlay-1|NBA|parlay|Timberwolves -4.5 + Grizzlies +4.5|Timberwolves @ Pelicans + Thunder @ Grizzlies|266|BetMGM + FanDuel|0.5|pro|loss|1 of 2 legs
+2026-11-07-nba-1|NBA|prop|Nikola Jokic Under 26.5 points|Nuggets vs Pacers (Mexico City)|-118|FanDuel|1|pro|win|Jokic 19 pts
+2026-11-07-ncaaf-1|NCAAF|spread|Kentucky +6|Kentucky @ Tennessee|-110|BetMGM|1|free|loss|Tennessee 34, Kentucky 6
+2026-11-07-nhl-1|NHL|moneyline|Canadiens ML|Canadiens @ Maple Leafs|-115|Caesars|1|free|win|Canadiens 4, Maple Leafs 2
+2026-11-07-nhl-2|NHL|total|Blues/Predators Under 5.5|Blues @ Predators|112|bet365|1|pro|win|Predators 3, Blues 1
+2026-11-07-parlay-1|Multi|parlay|Kentucky +6 + Canadiens ML|Kentucky @ Tennessee + Canadiens @ Maple Leafs|257|BetMGM + Caesars|0.5|pro|loss|1 of 2 legs
+2026-11-08-nba-1|NBA|moneyline|Pelicans ML|Pelicans @ Clippers|-116|FanDuel|1|free|loss|Clippers 139, Pelicans 123
+2026-11-08-nhl-1|NHL|total|Penguins/Ducks Over 7|Penguins @ Ducks|106|FanDuel|1|free|push|Ducks 5, Penguins 2
+2026-11-08-nhl-2|NHL|moneyline|Bruins ML|Panthers @ Bruins|-137|Caesars|1|pro|win|Bruins 4, Panthers 1
+2026-11-08-parlay-1|Multi|parlay|Pelicans ML + Bruins ML|Panthers @ Bruins + Pelicans @ Clippers|222|FanDuel + Caesars|0.5|pro|loss|1 of 2 legs
+2026-11-09-nba-1|NBA|moneyline|Hawks ML|Lakers @ Hawks|105|theScore Bet|1|free|loss|Lakers 124, Hawks 114
+2026-11-09-nhl-1|NHL|total|Flyers/Canucks Over 6.5|Flyers @ Canucks|110|DraftKings|1|pro|loss|Flyers 3, Canucks 1
+2026-11-09-parlay-1|Multi|parlay|Hawks ML + Flyers/Canucks Over 6.5|Lakers @ Hawks + Flyers @ Canucks|331|theScore + DraftKings|0.5|pro|loss|0 of 2 legs
+2026-11-10-nba-1|NBA|spread|Thunder -1.5|Thunder @ Trail Blazers|-113|bet365|1|free|loss|Trail Blazers 123, Thunder 103
+2026-11-10-nba-2|NBA|prop|Shai Gilgeous-Alexander Over 5.5 assists|Thunder @ Trail Blazers|-108|BetRivers|1|pro|loss|SGA 3 ast
+2026-11-10-nba-3|NBA|prop|Tyrese Maxey Over 5.5 assists|Celtics @ 76ers|-118|BetRivers|1|pro|loss|Maxey 4 ast
+2026-11-10-nhl-1|NHL|moneyline|Senators ML|Capitals @ Senators|-125|DraftKings|1|pro|loss|Capitals 3, Senators 2 OT
+2026-11-10-parlay-1|Multi|parlay|Thunder -1.5 + Senators ML|Capitals @ Senators + Thunder @ Trail Blazers|239|bet365|0.5|pro|loss|0 of 2 legs
+2026-11-11-nba-1|NBA|spread|Celtics -6.5|Celtics @ Raptors|-108|FanDuel|1|free|loss|Celtics 98, Raptors 93
+2026-11-11-nba-2|NBA|spread|Jazz +4.5|Magic @ Jazz|115|FanDuel|1|pro|loss|Magic 123, Jazz 108
+2026-11-11-nba-3|NBA|spread|Nuggets -3.5|Nuggets @ Grizzlies|-114|DraftKings|1|pro|win|Nuggets 123, Grizzlies 118
+2026-11-11-nba-4|NBA|prop|Andrew Nembhard Over 7.5 assists|Wizards @ Pacers|110|FanDuel|1|pro|win|Nembhard 10 ast
+2026-11-11-ncaaf-1|NCAAF|total|Buffalo/Ball State Under 51.5|Buffalo @ Ball State|-112|BetMGM|1|pro|win|Buffalo 28, Ball State 7
+2026-11-11-parlay-1|Multi|parlay|Celtics -6.5 + Jazz +4.5|Celtics @ Raptors + Magic @ Jazz|314|FanDuel|0.5|pro|loss|0 of 2 legs
+2026-11-12-nfl-1|NFL|total|Commanders/Giants Under 40.5|Commanders @ Giants|-102|DraftKings|1|free|loss|Commanders 24, Giants 21
+2026-11-12-nhl-1|NHL|moneyline|Blue Jackets ML|Lightning @ Blue Jackets|-102|DraftKings|1|pro|loss|Lightning 3, Blue Jackets 1
+2026-11-12-parlay-1|Multi|parlay|Commanders/Giants Under 40.5 + Blue Jackets ML|Lightning @ Blue Jackets + Commanders @ Giants|292|DraftKings|0.5|pro|loss|0 of 2 legs
+2026-11-13-nhl-1|NHL|spread|Rangers -1.5|Rangers @ Canucks|118|bet365|1|free|win|Rangers 5, Canucks 1
+2026-11-14-nba-1|NBA|spread|Pistons -4.5|Pistons @ Heat|-114|bet365|1|free|loss|Heat 137, Pistons 117
+2026-11-14-nba-2|NBA|moneyline|Mavericks ML|Mavericks @ Cavaliers|-108|FanDuel|1|pro|loss|Cavaliers 127, Mavericks 117
+2026-11-14-nba-3|NBA|prop|Nikola Jokic Under 10.5 assists|Nuggets @ Pelicans|-138|FanDuel|1|pro|win|Jokic 10 ast
+2026-11-14-ncaaf-1|NCAAF|spread|Michigan +10.5|Michigan @ Oregon|-109|Caesars|1|pro|loss|Oregon 31, Michigan 7
+2026-11-14-nhl-1|NHL|moneyline|Blues ML|Panthers @ Blues|100|FanDuel|1|free|loss|Panthers 4, Blues 1
+2026-11-14-parlay-1|Multi|parlay|Pistons -4.5 + Blues ML|Panthers @ Blues + Pistons @ Heat|272|bet365|0.5|pro|loss|0 of 2 legs
+2026-11-15-nba-1|NBA|spread|Knicks -4.5|Knicks @ Raptors|-105|BetMGM|1|free|loss|Knicks 112, Raptors 108 OT
+2026-11-15-nba-2|NBA|spread|Clippers -1.5|Hornets @ Clippers|-102|DraftKings|1|pro|win|Clippers 113, Hornets 105
+2026-11-15-nfl-1|NFL|total|Texans/Browns Under 41|Texans @ Browns|-112|BetMGM|1|pro|loss|Browns 27, Texans 24
+2026-11-15-nhl-1|NHL|moneyline|Predators ML|Predators @ Sharks|-167|bet365|1|free|loss|Sharks 4, Predators 2
+2026-11-15-parlay-1|Multi|parlay|Knicks -4.5 + Predators ML|Knicks @ Raptors + Predators @ Sharks|208|bet365|0.5|pro|loss|0 of 2 legs
+2026-11-16-nba-1|NBA|spread|Nuggets -9.5|Suns @ Nuggets|-110|Hard Rock Bet|1|pro|loss|Suns 117, Nuggets 105
+2026-11-16-nfl-1|NFL|total|Chargers/Ravens Under 39|Chargers @ Ravens|-110|BetMGM|1|free|loss|Chargers 23, Ravens 20
+2026-11-16-parlay-1|Multi|parlay|Chargers/Ravens Under 39 + Nuggets -9.5|Chargers @ Ravens + Suns @ Nuggets|257|BetMGM|0.5|pro|loss|0 of 2 legs
+2026-11-17-nba-1|NBA|total|Trail Blazers/Timberwolves Under 228.5|Trail Blazers @ Timberwolves|-110|DraftKings|1|free|win|Timberwolves 106, Trail Blazers 105
+2026-11-17-nba-2|NBA|spread|Knicks -2.5|Knicks @ Raptors|-113|bet365|1|pro|win|Knicks 111, Raptors 102
+2026-11-17-nhl-1|NHL|moneyline|Senators ML|Senators @ Jets|-129|bet365|1|free|win|Senators 2, Jets 1
+2026-11-17-nhl-2|NHL|moneyline|Ducks ML|Ducks @ Blues|123|bet365|1|pro|loss|Blues 8, Ducks 6
+2026-11-17-parlay-1|Multi|parlay|Senators ML + Knicks -2.5|Knicks @ Raptors + Senators @ Jets|235|bet365|0.5|pro|win|2 of 2 legs
+2026-11-18-nba-1|NBA|spread|Pelicans +7.5|Pistons @ Pelicans|-115|bet365|1|free|loss|Pistons 122, Pelicans 109
+2026-11-18-nba-2|NBA|moneyline|Magic ML|76ers @ Magic|105|bet365|1|pro|loss|76ers 121, Magic 116
+2026-11-18-nba-3|NBA|prop|VJ Edgecombe Over 13.5 points|76ers @ Magic|102|FanDuel|1|pro|win|Edgecombe 24 pts
+2026-11-18-ncaaf-1|NCAAF|total|Akron/UMass Over 46.5|Akron @ UMass|-107|Caesars|1|pro|win|Akron 34, UMass 33
+2026-11-18-parlay-1|Multi|parlay|Pelicans +7.5 + Akron/UMass Over 46.5|Akron @ UMass + Pistons @ Pelicans|257|bet365|0.5|pro|loss|1 of 2 legs
+2026-11-19-nba-1|NBA|total|Knicks/Timberwolves Under 216.5|Knicks @ Timberwolves|-110|BetMGM|1|free|win|Knicks 102, Timberwolves 99
+2026-11-19-nba-2|NBA|spread|Grizzlies -6.5|Warriors @ Grizzlies|-107|DraftKings|1|pro|win|Grizzlies 126, Warriors 98
+2026-11-19-nba-3|NBA|prop|Jalen Brunson Over 26.5 points|Knicks @ Timberwolves|-106|DraftKings|1|pro|loss|Brunson 21 pts
+2026-11-19-nba-4|NBA|prop|Victor Wembanyama Over 3.5 blocks|Clippers @ Spurs|-104|FanDuel|1|pro|loss|Wembanyama 1 blk
+2026-11-19-nhl-1|NHL|spread|Hurricanes -1.5|Canadiens @ Hurricanes|-109|Caesars|1|free|loss|Canadiens 2, Hurricanes 1 OT
+2026-11-19-nhl-2|NHL|moneyline|Blues ML|Blues @ Penguins|-106|Caesars|1|pro|win|Blues 5, Penguins 2
+2026-11-19-parlay-1|Multi|parlay|Knicks/Wolves Under 216.5 + Hurricanes -1.5|Canadiens @ Hurricanes + Knicks @ Timberwolves|266|Caesars|0.5|pro|loss|1 of 2 legs
+2026-11-20-nba-1|NBA|total|Rockets/Nuggets Under 225.5|Rockets @ Nuggets|-110|DraftKings|1|free|loss|Nuggets 133, Rockets 124
+2026-11-20-nba-2|NBA|spread|Pistons -7.5|Raptors @ Pistons|-104|DraftKings|1|free|loss|Raptors 105, Pistons 102
+2026-11-20-nba-3|NBA|spread|Magic -5.5|Magic @ Nets|-110|BetMGM|1|pro|loss|Magic 113, Nets 111
+2026-11-20-parlay-1|NBA|parlay|Rockets/Nuggets Under 225.5 + Pistons -7.5|Raptors @ Pistons + Rockets @ Nuggets|274|DraftKings|0.5|pro|loss|0 of 2 legs
+2026-11-21-nba-1|NBA|spread|Pelicans +17.5|Pelicans @ Spurs|-108|DraftKings|1|pro|loss|Spurs 114, Pelicans 91
+2026-11-21-ncaaf-1|NCAAF|total|Texas A&M/Oklahoma Under 37.5|Texas A&M @ Oklahoma|-105|BetMGM|1|free|win|Oklahoma 28, Texas A&M 7
+2026-11-21-ncaaf-2|NCAAF|total|Indiana/Washington Under 44.5|Indiana @ Washington|-115|theScore Bet|1|free|loss|Washington 27, Indiana 24 OT
+2026-11-21-parlay-1|NCAAF|parlay|Texas A&M/Oklahoma Under 37.5 + Indiana/Washington Under 44.5|Texas A&M @ Oklahoma + Indiana @ Washington|257|theScore Bet|0.5|pro|loss|1 of 2 legs
+2026-11-22-nfl-1|NFL|total|Dolphins/Bills Under 44.5|Dolphins @ Bills|-105|DraftKings|1|free|win|Bills 26, Dolphins 9
+2026-11-22-nfl-2|NFL|total|Steelers/Eagles Under 37.5|Steelers @ Eagles|-111|Consensus|1|free|win|Eagles 19, Steelers 16
+2026-11-22-nfl-3|NFL|spread|Panthers -3|Ravens @ Panthers|-102|DraftKings|1|pro|loss|Panthers 35, Ravens 33
+2026-11-22-nfl-4|NFL|prop|James Cook Over 92.5 rushing yards|Dolphins @ Bills|-113|DraftKings|1|pro|loss|Cook 89 yds
+2026-11-22-nfl-5|NFL|prop|Chuba Hubbard Over 18.5 rush attempts|Ravens @ Panthers|-103|DraftKings|1|pro|win|Hubbard 27 car
+2026-11-22-parlay-1|NFL|parlay|Dolphins/Bills Under 44.5 + Steelers/Eagles Under 37.5|Dolphins @ Bills + Steelers @ Eagles|271|DraftKings + consensus|0.5|pro|win|2 of 2 legs
+2026-11-23-nba-1|NBA|moneyline|Grizzlies ML|Grizzlies @ Hornets|-164|FanDuel|1|free|win|Grizzlies 117, Hornets 111
+2026-11-23-nfl-1|NFL|prop|Jayden Daniels Under 42.5 rushing yards|Bengals @ Commanders|-115|Hard Rock Bet|1|pro|loss|Daniels 55 yds
+2026-11-24-nba-1|NBA|spread|Pistons -2.5|Pistons @ Magic|100|BetRivers|1|free|win|Pistons 104, Magic 86
+2026-11-24-nba-2|NBA|prop|Franz Wagner Over 36.5 pts+reb+ast|Pistons @ Magic|-109|DraftKings|1|pro|loss|Wagner 35 PRA
+2026-11-24-ncaaf-1|NCAAF|total|Miami (OH)/Western Michigan Under 46.5|Miami (OH) @ Western Michigan|-110|bet365|1|pro|loss|Miami (OH) 28, WMU 24
+2026-11-24-nhl-1|NHL|total|Golden Knights/Oilers Over 6.5|Golden Knights @ Oilers|105|BetRivers|1|free|win|Golden Knights 5, Oilers 3
+2026-11-24-parlay-1|Multi|parlay|Pistons -2.5 + Arsenal/Dortmund Under 2.5|Pistons @ Magic + Arsenal vs Dortmund|350|BetRivers + consensus|0.5|pro|win|2 of 2 legs
+2026-11-24-ucl-1|Soccer|total|Arsenal vs Dortmund Under 2.5 goals|Arsenal vs Dortmund (UCL)|125|Consensus|1|pro|win|Arsenal 1, Dortmund 1
+2026-11-25-nba-1|NBA|prop|Shai Gilgeous-Alexander Over 32.5 points|Timberwolves @ Thunder|-105|BetMGM|1|free|loss|SGA 32 pts
+2026-11-25-nba-2|NBA|prop|Cam Spencer Over 14.5 points+assists|Clippers @ Grizzlies|-120|FanDuel|1|pro|win|Spencer 20 P+A
+2026-11-25-nba-3|NBA|prop|Devin Booker Over 5.5 assists|Suns @ Rockets|118|FanDuel|1|pro|loss|Booker 5 ast
+2026-11-25-nfl-1|NFL|prop|Matthew Stafford Under 33.5 pass attempts|Packers @ Rams|-104|DraftKings|1|pro|win|Stafford 23 att
+2026-11-25-parlay-1|NBA|parlay|SGA Over 32.5 pts + Cam Spencer Over 14.5 P+A|Timberwolves @ Thunder + Clippers @ Grizzlies|258|BetMGM + FanDuel|0.5|pro|loss|1 of 2 legs
+2026-11-26-nfl-1|NFL|total|Chiefs/Bills Under 46|Chiefs @ Bills|-110|BetMGM|1|free|win|Bills 13, Chiefs 10
+2026-11-26-nfl-2|NFL|prop|Jahmyr Gibbs Over 88.5 rushing yards|Bears @ Lions|-115|bet365|1|free|win|Gibbs 205 yds
+2026-11-26-nfl-3|NFL|prop|James Cook Over 82.5 rushing yards|Chiefs @ Bills|-112|DraftKings|1|pro|win|Cook 117 yds
+2026-11-26-nfl-4|NFL|prop|CeeDee Lamb Under 90.5 receiving yards|Eagles @ Cowboys|-113|DraftKings|1|pro|loss|Lamb 134 yds
+2026-11-26-parlay-1|NFL|parlay|Gibbs Over 88.5 rush yds + Cook Over 82.5 rush yds|Bears @ Lions + Chiefs @ Bills|254|bet365 + DraftKings|0.5|pro|win|2 of 2 legs
+2026-11-27-nba-1|NBA|prop|Giannis Antetokounmpo Over 5.5 assists|Heat @ Knicks|117|BetRivers|1|pro|loss|Giannis 3 ast
+2026-11-27-nba-2|NBA|prop|Klay Thompson Over 3.5 threes|Mavericks @ Suns|140|FanDuel|1|pro|pending|Under owner review
+2026-11-27-nfl-1|NFL|total|Broncos/Steelers Under 36.5|Broncos @ Steelers|-101|DraftKings|1|free|win|Steelers 27, Broncos 5
+2026-11-27-parlay-1|NBA|parlay|Giannis Over 5.5 assists + Klay Thompson Over 3.5 threes|Heat @ Knicks + Mavericks @ Suns|421|BetRivers + FanDuel|0.5|pro|loss|Giannis leg lost
+2026-11-28-nba-1|NBA|total|Nets/Hornets Over 212.5|Nets @ Hornets|-108|DraftKings|1|pro|win|Nets 118, Hornets 116
+2026-11-28-nba-2|NBA|prop|Trae Young Over 8.5 assists|Magic @ Wizards|122|FanDuel|1|pro|loss|Young 7 ast
+2026-11-28-ncaaf-1|NCAAF|total|Michigan/Ohio State Under 36.5|Michigan @ Ohio State|-102|DraftKings|1|free|loss|Ohio State 45, Michigan 0
+2026-11-28-ncaaf-2|NCAAF|spread|Clemson +6.5|South Carolina @ Clemson|-105|bet365|1|free|win|Clemson 21, South Carolina 17
+2026-11-28-parlay-1|NCAAF|parlay|Michigan/Ohio State Under 36.5 + Clemson +6.5|Michigan @ Ohio State + South Carolina @ Clemson|287|DraftKings + bet365|0.5|pro|loss|Under leg lost
+2026-11-29-nba-1|NBA|spread|Kings +8.5|Timberwolves @ Kings|-105|BetMGM|1|pro|loss|Timberwolves 116, Kings 98
+2026-11-29-nba-2|NBA|prop|Franz Wagner Under 7.5 assists|Magic @ Pistons|-105|bet365|1|pro|win|Wagner 7 ast
+2026-11-29-nba-3|NBA|prop|Jalen Brunson Under 2.5 threes|Hawks @ Knicks|120|bet365|1|pro|win|Brunson 2 threes
+2026-11-29-nfl-1|NFL|total|Raiders/Browns Under 38.5|Raiders @ Browns|-106|FanDuel|1|free|win|Raiders 16, Browns 13
+2026-11-29-nfl-2|NFL|moneyline|Seahawks ML|Seahawks @ 49ers|-115|Caesars|1|free|loss|49ers 20, Seahawks 17
+2026-11-29-parlay-1|NFL|parlay|Raiders/Browns Under 38.5 + Seahawks ML|Seahawks @ 49ers + Raiders @ Browns|263|FanDuel + Caesars|0.5|pro|loss|1 of 2 legs
+2026-11-30-nba-1|NBA|prop|Jayson Tatum Under 27.5 points|Celtics @ Mavericks|-105|bet365|1|pro|win|Tatum 22 pts
+2026-11-30-nfl-1|NFL|total|Panthers/Buccaneers Under 43.5|Panthers @ Buccaneers|-105|DraftKings|1|free|loss|Panthers 38, Buccaneers 20
+2026-11-30-nfl-2|NFL|prop|Baker Mayfield Under 1.5 passing TDs|Panthers @ Buccaneers|-130|FanDuel|1|pro|win|Mayfield 1 TD
+2026-11-30-nfl-3|NFL|prop|Bucky Irving Over 81.5 rushing yards|Panthers @ Buccaneers|-112|DraftKings|1|pro|win|Irving 144 yds
+2026-11-30-parlay-1|Multi|parlay|Panthers/Buccaneers Under 43.5 + Tatum Under 27.5 pts|Celtics @ Mavericks + Panthers @ Buccaneers|281|DraftKings + bet365|0.5|pro|loss|1 of 2 legs
+2026-12-01-nba-1|NBA|spread|Grizzlies +5.5|Grizzlies @ 76ers|-109|BetRivers|1|free|loss|76ers 103, Grizzlies 97
+2026-12-01-nba-2|NBA|spread|Bulls +7.5|Knicks @ Bulls|100|Fanatics|1|pro|win|Bulls 123, Knicks 117
+2026-12-01-nba-3|NBA|prop|Andrew Nembhard Over 6.5 assists|Pacers @ Cavaliers|103|DraftKings|1|pro|loss|Nembhard 5 ast
+2026-12-01-nhl-1|NHL|total|Flames/Red Wings Under 5.5|Flames @ Red Wings|-102|BetMGM|1|free|win|Flames 3, Red Wings 1
+2026-12-01-parlay-1|Multi|parlay|Grizzlies +5.5 + Flames/Red Wings Under 5.5|Grizzlies @ 76ers + Flames @ Red Wings|280|BetRivers + BetMGM|0.5|pro|loss|1 of 2 legs
+2026-12-02-nba-1|NBA|prop|Austin Reaves Over 4.5 rebounds|Lakers @ Pelicans|134|FanDuel|1|pro|loss|Reaves 4 reb
+2026-12-02-nhl-1|NHL|total|Jets/Mammoth Over 6.5|Jets @ Mammoth|110|DraftKings|1|free|win|Mammoth 6, Jets 5 SO
+2026-12-02-nhl-2|NHL|moneyline|Blues ML|Penguins @ Blues|-135|DraftKings|1|free|loss|Penguins 3, Blues 2
+2026-12-02-parlay-1|NHL|parlay|Jets/Mammoth Over 6.5 + Blues ML|Penguins @ Blues + Jets @ Mammoth|266|DraftKings|0.5|pro|loss|1 of 2 legs
+2026-12-03-nba-1|NBA|moneyline|Bulls ML|Cavaliers @ Bulls|140|BetRivers|1|pro|loss|Cavaliers 116, Bulls 104
+2026-12-03-nfl-1|NFL|total|Chiefs/Rams Under 43.5|Chiefs @ Rams|-112|BetMGM|1|free|win|Chiefs 17, Rams 10
+2026-12-03-nhl-1|NHL|moneyline|Wild ML|Wild @ Kings|-137|bet365|1|free|win|Wild 5, Kings 3
+2026-12-03-nhl-2|NHL|total|Avalanche/Red Wings Under 5.5|Avalanche @ Red Wings|112|bet365|1|pro|win|Avalanche 4, Red Wings 0
+2026-12-03-parlay-1|Multi|parlay|Chiefs/Rams Under 43.5 + Wild ML|Chiefs @ Rams + Wild @ Kings|227|BetMGM + bet365|0.5|pro|win|2 of 2 legs
+2026-12-04-nba-1|NBA|spread|Spurs -8.5|Spurs @ Mavericks|-107|BetRivers|1|pro|loss|Spurs 129, Mavericks 122
+2026-12-04-nba-2|NBA|prop|Victor Wembanyama Over 30.5 points|Spurs @ Mavericks|-106|Hard Rock Bet|1|pro|win|Wembanyama 40 pts
+2026-12-04-nba-3|NBA|prop|Victor Wembanyama Over 12.5 rebounds|Spurs @ Mavericks|-102|Hard Rock Bet|1|pro|loss|Wembanyama 6 reb
+2026-12-04-ncaaf-1|NCAAF|total|San Diego State/Boise State Under 57.5|San Diego State @ Boise State|-107|Caesars|1|free|win|Boise State 28, SDSU 17
+2026-12-04-ncaaf-2|NCAAF|total|Jacksonville State/Liberty Under 50.5|Jacksonville State @ Liberty|-102|DraftKings|1|free|win|Jax State 20, Liberty 17
+2026-12-04-nhl-1|NHL|spread|Sabres -1.5|Sabres @ Canucks|124|Caesars|1|pro|win|Sabres 6, Canucks 4
+2026-12-04-parlay-1|NCAAF|parlay|SDSU/Boise St Under 57.5 + JVST/Liberty Under 50.5|SDSU @ Boise State + Jax State @ Liberty|283|Caesars + DraftKings|0.5|pro|win|2 of 2 legs
+2026-12-05-nba-1|NBA|total|Grizzlies/Trail Blazers Under 224.5|Grizzlies @ Trail Blazers|-114|FanDuel|1|free|win|Grizzlies 102, Trail Blazers 88
+2026-12-05-nba-2|NBA|prop|Ty Jerome Under 21.5 points|Grizzlies @ Trail Blazers|-132|FanDuel|1|pro|win|Jerome 15 pts
+2026-12-05-nba-3|NBA|prop|Deni Avdija Over 5.5 assists|Grizzlies @ Trail Blazers|110|BetRivers|1|pro|loss|Avdija 5 ast
+2026-12-05-ncaaf-1|NCAAF|total|Toledo/Buffalo Under 49.5|Toledo vs Buffalo (MAC title)|-110|BetMGM|1|free|win|Toledo 17, Buffalo 16
+2026-12-05-ncaaf-2|NCAAF|spread|Buffalo +7.5|Toledo vs Buffalo (MAC title)|-105|theScore Bet|1|pro|win|Toledo 17, Buffalo 16
+2026-12-05-nhl-1|NHL|total|Mammoth/Kings Over 6.5|Mammoth @ Kings|102|FanDuel|1|pro|loss|Kings 4, Mammoth 1
+2026-12-05-parlay-1|Mixed|parlay|Toledo/Buffalo Under 49.5 + Grizzlies/Blazers Under 224.5|Toledo vs Buffalo + Grizzlies @ Trail Blazers|258|BetMGM + FanDuel|0.5|pro|win|2 of 2 legs
+2026-12-06-nfl-1|NFL|total|Commanders/Titans Under 42.5|Commanders @ Titans|-112|DraftKings|1|free|loss|Titans 27, Commanders 20
+2026-12-06-nfl-2|NFL|total|Jaguars/Bears Under 42.5|Jaguars @ Bears|-108|DraftKings|1|free|win|Bears 27, Jaguars 9
+2026-12-06-nfl-3|NFL|total|Bengals/Browns Under 39.5|Bengals @ Browns|-103|DraftKings|1|pro|win|Browns 27, Bengals 10
+2026-12-06-parlay-1|NFL|parlay|Commanders/Titans Under 42.5 + Jaguars/Bears Under 42.5|Commanders @ Titans + Jaguars @ Bears|265|DraftKings|0.5|pro|loss|1 of 2 legs
+2026-12-07-nba-1|NBA|moneyline|Warriors ML|Warriors @ Pelicans|-150|Fanatics|1|free|win|Warriors 120, Pelicans 119
+2026-12-07-nba-2|NBA|prop|Stephen Curry Over 21.5 points|Warriors @ Pelicans|-118|FanDuel|1|pro|win|Curry 47 pts
+2026-12-07-nfl-1|NFL|prop|Jaxon Smith-Njigba Over 112.5 receiving yards|Cowboys @ Seahawks|-113|DraftKings|1|pro|loss|JSN 32 yds
+2026-12-07-nhl-1|NHL|moneyline|Blue Jackets ML|Blue Jackets @ Lightning|131|Caesars|1|pro|win|Blue Jackets 3, Lightning 2 SO
+2026-12-07-parlay-1|Multi|parlay|Curry Over 21.5 pts + Smith-Njigba Over 112.5 rec yds|Warriors @ Pelicans + Cowboys @ Seahawks|243|DraftKings|0.5|pro|loss|1 of 2 legs
+2026-12-08-nba-1|NBA|prop|Victor Wembanyama Over 30.5 points|Spurs @ Grizzlies|-106|DraftKings|1|pro|win|Wembanyama 35 pts
+2026-12-08-nba-2|NBA|team total|Grizzlies team total Under 106.5|Spurs @ Grizzlies|-110|DraftKings|1|pro|win|Grizzlies 91
+2026-12-08-nhl-1|NHL|moneyline|Blues ML|Avalanche @ Blues|-105|DraftKings|1|free|win|Blues 5, Avalanche 2
+2026-12-08-nhl-2|NHL|moneyline|Predators ML|Predators @ Flames|-145|BetMGM|1|pro|loss|Flames 6, Predators 5
+2026-12-08-parlay-1|NHL|parlay|Blues ML + Predators ML|Avalanche @ Blues + Predators @ Flames|227|DraftKings|0.5|pro|loss|1 of 2 legs
+2026-12-09-nhl-1|NHL|puck line|Kings -1.5|Sharks @ Kings, Wed 9:30 PM ET|124|DraftKings|1|free|pending|

@@ -33,8 +33,7 @@ def get(url, auth=True):
                 403: "the bot can't see #site-feed; allow View Channel + Read Message History",
                 404: "the DISCORD_FEED_CHANNEL secret isn't the #site-feed channel id"}.get(e.code, "")
         body = e.read()[:200].decode("utf-8", "replace")
-        print(f"::error::Discord returned HTTP {e.code} for {url.split('?')[0]} {hint} {body}")
-        raise SystemExit(1)
+        raise RuntimeError(f"Discord returned HTTP {e.code} for {url.split('?')[0].split('/')[2]}{url.split('?')[0].split('discord.com')[-1] if 'discord.com' in url else ''}: {hint} {body}")
 
 
 def clean(item, fields):
@@ -99,10 +98,32 @@ def main():
         ladder["updated"] = now
         json.dump(ladder, open("data/ladder.json", "w"), indent=0, ensure_ascii=False)
     print(f"picks changed: {pc}, ladder changed: {lc}")
+    if not msgs:
+        print("note: #site-feed returned no messages")
+
+
+def status(ok, message):
+    """Record the last outcome in data/sync-status.json (only rewritten when it changes)."""
+    path = "data/sync-status.json"
+    new = {"ok": ok, "message": message[:400]}
+    try:
+        old = json.load(open(path))
+        if old.get("ok") == ok and old.get("message") == new["message"]:
+            return
+    except Exception:
+        pass
+    new["since"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    json.dump(new, open(path, "w"), indent=1)
 
 
 if __name__ == "__main__":
-    if not os.environ.get("DISCORD_BOT_TOKEN") or not os.environ.get("DISCORD_FEED_CHANNEL"):
-        print("DISCORD_BOT_TOKEN / DISCORD_FEED_CHANNEL secrets not set yet; nothing to do.")
-        sys.exit(0)
-    main()
+    tok, ch = os.environ.get("DISCORD_BOT_TOKEN", ""), os.environ.get("DISCORD_FEED_CHANNEL", "")
+    if not tok.strip() or not ch.strip():
+        msg = "Missing secret(s): " + ", ".join(n for n, v in (("DISCORD_BOT_TOKEN", tok), ("DISCORD_FEED_CHANNEL", ch)) if not v.strip())
+        print(msg); status(False, msg); sys.exit(0)
+    try:
+        main()
+        status(True, "working")
+    except Exception as e:  # report, don't crash, so the status file gets committed
+        msg = f"{type(e).__name__}: {e}"
+        print("::error::" + msg); status(False, msg)

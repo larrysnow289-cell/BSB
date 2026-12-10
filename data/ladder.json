@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T03:11:39+00:00",
+"updated": "2026-12-10T19:23:37+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -569,6 +569,21 @@
 "book": "DraftKings",
 "stake": 194.34,
 "toPay": 435.32,
+"result": "win",
+"final": "Kings 6, Sharks 3"
+},
+{
+"id": "L19-R3",
+"ladderNo": 19,
+"rung": 3,
+"date": "2026-12-10",
+"sport": "NHL",
+"selection": "Senators ML",
+"event": "Golden Knights @ Senators",
+"odds": -122,
+"book": "BetRivers",
+"stake": 435.32,
+"toPay": 792.14,
 "result": "pending"
 }
 ]

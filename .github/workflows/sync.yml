@@ -1,0 +1,32 @@
+name: Sync picks from Discord
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"   # every 15 minutes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pull updates from #site-feed
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_FEED_CHANNEL: ${{ secrets.DISCORD_FEED_CHANNEL }}
+        run: python3 scripts/pull_feed.py
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet data; then echo "No changes"; exit 0; fi
+          git config user.name "Better Sports Better"
+          git config user.email "noreply@bettersportsbetter.com"
+          git add data
+          git commit -m "Site sync $(TZ=America/New_York date '+%Y-%m-%d %H:%M ET')"
+          git push

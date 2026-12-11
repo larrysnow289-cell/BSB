@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T22:21:28+00:00",
+"updated": "2026-12-11T14:53:27+00:00",
 "picks": [
 {
 "id": "2026-10-06-ncaaf-1",
@@ -3483,9 +3483,10 @@
 "book": "BetRivers",
 "units": 1,
 "tier": "free",
-"result": "pending",
+"result": "win",
 "date": "2026-12-10",
-"start": "2026-12-10T19:00:00-05:00"
+"start": "2026-12-10T19:00:00-05:00",
+"final": "Senators 5, Golden Knights 2"
 },
 {
 "id": "2026-12-10-nhl-2",
@@ -3497,9 +3498,10 @@
 "book": "bet365",
 "units": 1,
 "tier": "pro",
-"result": "pending",
+"result": "loss",
 "date": "2026-12-10",
-"start": "2026-12-10T21:00:00-05:00"
+"start": "2026-12-10T21:00:00-05:00",
+"final": "Mammoth 3, Blues 1"
 },
 {
 "id": "2026-12-10-parlay-1",
@@ -3511,10 +3513,11 @@
 "book": "BetRivers + bet365",
 "units": 0.5,
 "tier": "pro",
-"result": "pending",
+"result": "loss",
 "inRecord": false,
 "date": "2026-12-10",
-"start": "2026-12-10T19:00:00-05:00"
+"start": "2026-12-10T19:00:00-05:00",
+"final": "OTT won 5-2; STL lost 1-3"
 }
 ]
 }

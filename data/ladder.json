@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T22:16:24+00:00",
+"updated": "2026-12-13T23:24:11+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -600,8 +600,9 @@
 "book": "FanDuel",
 "stake": 792.14,
 "toPay": 1480.96,
-"result": "pending",
-"start": "2026-12-13T13:00:00-05:00"
+"result": "loss",
+"start": "2026-12-13T13:00:00-05:00",
+"final": "Bears 29, Dolphins 23 (52 total)"
 }
 ]
 }

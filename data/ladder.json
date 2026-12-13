@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T12:49:49+00:00",
+"updated": "2026-12-13T14:15:44+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -587,6 +587,21 @@
 "result": "win",
 "start": "2026-12-10T19:00:00-05:00",
 "final": "Senators 5, Golden Knights 2"
+},
+{
+"id": "L19-R4",
+"ladderNo": 19,
+"rung": 4,
+"date": "2026-12-13",
+"sport": "NFL",
+"selection": "Bears/Dolphins Under 40.5",
+"event": "Bears @ Dolphins, Sun 1:00 PM ET",
+"odds": -115,
+"book": "FanDuel",
+"stake": 792.14,
+"toPay": 1480.96,
+"result": "pending",
+"start": "2026-12-13T13:00:00-05:00"
 }
 ]
 }

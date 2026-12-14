@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T13:17:30+00:00",
+"updated": "2026-12-14T15:20:52+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -603,6 +603,21 @@
 "result": "loss",
 "start": "2026-12-13T13:00:00-05:00",
 "final": "Bears 29, Dolphins 23 (52 total)"
+},
+{
+"id": "L20-R1",
+"ladderNo": 20,
+"rung": 1,
+"date": "2026-12-14",
+"sport": "NHL",
+"selection": "Avalanche ML",
+"event": "Mammoth @ Avalanche, Mon 9:00 PM ET",
+"odds": -148,
+"book": "DraftKings",
+"stake": 100,
+"toPay": 167.57,
+"result": "pending",
+"start": "2026-12-14T21:00:00-05:00"
 }
 ]
 }

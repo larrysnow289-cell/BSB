@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T12:35:14+00:00",
+"updated": "2026-12-15T14:32:05+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -611,13 +611,29 @@
 "date": "2026-12-14",
 "sport": "NHL",
 "selection": "Avalanche ML",
-"event": "Mammoth @ Avalanche, Mon 9:00 PM ET",
+"event": "Mammoth @ Avalanche",
 "odds": -148,
 "book": "DraftKings",
 "stake": 100,
 "toPay": 167.57,
+"result": "loss",
+"start": "2026-12-14T21:00:00-05:00",
+"final": "Mammoth 3, Avalanche 2 (OT)"
+},
+{
+"id": "L21-R1",
+"ladderNo": 21,
+"rung": 1,
+"date": "2026-12-15",
+"sport": "NHL",
+"selection": "Islanders ML",
+"event": "Islanders @ Mammoth",
+"odds": 110,
+"book": "DraftKings",
+"stake": 100,
+"toPay": 210,
 "result": "pending",
-"start": "2026-12-14T21:00:00-05:00"
+"start": "2026-12-15T21:00:00-05:00"
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T13:27:37+00:00",
+"updated": "2026-12-16T14:25:53+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -632,8 +632,24 @@
 "book": "DraftKings",
 "stake": 100,
 "toPay": 210,
+"result": "win",
+"start": "2026-12-15T21:00:00-05:00",
+"final": "Islanders 3, Mammoth 2 (OT)"
+},
+{
+"id": "L21-R2",
+"ladderNo": 21,
+"rung": 2,
+"date": "2026-12-16",
+"sport": "NBA",
+"selection": "Bulls ML",
+"event": "Jazz @ Bulls",
+"odds": -124,
+"book": "DraftKings",
+"stake": 210,
+"toPay": 379.35,
 "result": "pending",
-"start": "2026-12-15T21:00:00-05:00"
+"start": "2026-12-16T20:00:00-05:00"
 }
 ]
 }

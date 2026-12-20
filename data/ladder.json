@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T23:16:57+00:00",
+"updated": "2026-12-20T23:57:59+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -707,13 +707,14 @@
 "date": "2026-12-20",
 "sport": "NFL",
 "selection": "Ravens +2.5",
-"event": "Ravens @ Steelers",
+"event": "Ravens @ Steelers, Sun 1:00 PM ET",
 "odds": -102,
 "book": "DraftKings",
 "stake": 100,
 "toPay": 198.04,
-"result": "pending",
-"start": "2026-12-20T13:00:00-05:00"
+"result": "win",
+"start": "2026-12-20T13:00:00-05:00",
+"final": "Ravens 13, Steelers 13 (OT tie)"
 }
 ]
 }

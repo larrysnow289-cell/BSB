@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T13:25:04+00:00",
+"updated": "2026-12-20T14:27:24+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -691,7 +691,7 @@
 "date": "2026-12-19",
 "sport": "NCAAF",
 "selection": "Iowa/Tennessee Under 36.5",
-"event": "Iowa @ Tennessee (CFP First Round), Sat 12:00 PM ET",
+"event": "Iowa @ Tennessee (CFP First Round)",
 "odds": -105,
 "book": "Consensus (Covers + Action Network)",
 "stake": 100,
@@ -699,6 +699,21 @@
 "result": "loss",
 "start": "2026-12-19T12:00:00-05:00",
 "final": "Iowa 25, Tennessee 24 (49 total)"
+},
+{
+"id": "L24-R1",
+"ladderNo": 24,
+"rung": 1,
+"date": "2026-12-20",
+"sport": "NFL",
+"selection": "Ravens +2.5",
+"event": "Ravens @ Steelers",
+"odds": -102,
+"book": "DraftKings",
+"stake": 100,
+"toPay": 198.04,
+"result": "pending",
+"start": "2026-12-20T13:00:00-05:00"
 }
 ]
 }

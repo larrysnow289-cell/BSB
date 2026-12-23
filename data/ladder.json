@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T14:00:37+00:00",
+"updated": "2026-12-23T14:55:57+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -744,8 +744,24 @@
 "book": "FanDuel",
 "stake": 100,
 "toPay": 189.29,
+"result": "win",
+"start": "2026-12-22T20:00:00-05:00",
+"final": "SGA 31 pts; Pistons 127, Thunder 117"
+},
+{
+"id": "L25-R2",
+"ladderNo": 25,
+"rung": 2,
+"date": "2026-12-23",
+"sport": "NBA",
+"selection": "Nets +11.5",
+"event": "Spurs @ Nets",
+"odds": -114,
+"book": "DraftKings",
+"stake": 189.29,
+"toPay": 355.33,
 "result": "pending",
-"start": "2026-12-22T20:00:00-05:00"
+"start": "2026-12-23T19:30:00-05:00"
 }
 ]
 }

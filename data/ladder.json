@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T13:27:13+00:00",
+"updated": "2026-12-24T14:25:31+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -760,8 +760,24 @@
 "book": "DraftKings",
 "stake": 189.29,
 "toPay": 355.33,
+"result": "win",
+"start": "2026-12-23T19:30:00-05:00",
+"final": "Spurs 94, Nets 90 (Nets +11.5 cover)"
+},
+{
+"id": "L25-R3",
+"ladderNo": 25,
+"rung": 3,
+"date": "2026-12-24",
+"sport": "NFL",
+"selection": "Texans/Eagles Under 35.5",
+"event": "Texans @ Eagles (TNF), Thu 8:15 PM ET",
+"odds": -104,
+"book": "FanDuel",
+"stake": 355.33,
+"toPay": 696.99,
 "result": "pending",
-"start": "2026-12-23T19:30:00-05:00"
+"start": "2026-12-24T20:15:00-05:00"
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T13:17:47+00:00",
+"updated": "2026-12-25T14:09:24+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -776,8 +776,24 @@
 "book": "FanDuel",
 "stake": 355.33,
 "toPay": 696.99,
+"result": "win",
+"start": "2026-12-24T20:15:00-05:00",
+"final": "Texans 17, Eagles 13 (30 total)"
+},
+{
+"id": "L25-R4",
+"ladderNo": 25,
+"rung": 4,
+"date": "2026-12-25",
+"sport": "NFL",
+"selection": "Rams/Seahawks Under 38.5",
+"event": "Rams @ Seahawks, Fri 8:15 PM ET",
+"odds": 100,
+"book": "FanDuel",
+"stake": 696.99,
+"toPay": 1393.98,
 "result": "pending",
-"start": "2026-12-24T20:15:00-05:00"
+"start": "2026-12-25T20:15:00-05:00"
 }
 ]
 }

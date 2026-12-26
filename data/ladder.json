@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T13:57:50+00:00",
+"updated": "2026-12-26T14:37:02+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -792,8 +792,24 @@
 "book": "FanDuel",
 "stake": 696.99,
 "toPay": 1393.98,
+"result": "win",
+"start": "2026-12-25T20:15:00-05:00",
+"final": "Seahawks 20, Rams 13"
+},
+{
+"id": "L25-R5",
+"ladderNo": 25,
+"rung": 5,
+"date": "2026-12-26",
+"sport": "NFL",
+"selection": "Bengals/Colts Under 53.5",
+"event": "Bengals @ Colts, Sat 4:30 PM ET",
+"odds": -104,
+"book": "DraftKings",
+"stake": 1393.98,
+"toPay": 2734.35,
 "result": "pending",
-"start": "2026-12-25T20:15:00-05:00"
+"start": "2026-12-26T16:30:00-05:00"
 }
 ]
 }

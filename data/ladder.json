@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T23:16:23+00:00",
+"updated": "2026-12-27T23:51:17+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -824,8 +824,9 @@
 "book": "DraftKings",
 "stake": 100,
 "toPay": 190.09,
-"result": "pending",
-"start": "2026-12-27T13:00:00-05:00"
+"result": "loss",
+"start": "2026-12-27T13:00:00-05:00",
+"final": "Saints 41, Cardinals 16"
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T13:43:16+00:00",
+"updated": "2026-12-28T14:39:23+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -827,6 +827,21 @@
 "result": "loss",
 "start": "2026-12-27T13:00:00-05:00",
 "final": "Saints 41, Cardinals 16"
+},
+{
+"id": "L27-R1",
+"ladderNo": 27,
+"rung": 1,
+"date": "2026-12-28",
+"sport": "NHL",
+"selection": "Wild ML",
+"event": "Golden Knights @ Wild, Mon 2:00 PM ET",
+"odds": -148,
+"book": "DraftKings",
+"stake": 100,
+"toPay": 167.57,
+"result": "pending",
+"start": "2026-12-28T14:00:00-05:00"
 }
 ]
 }

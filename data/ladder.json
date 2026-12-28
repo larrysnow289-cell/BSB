@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T22:59:23+00:00",
+"updated": "2026-12-28T23:42:54+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -840,8 +840,9 @@
 "book": "DraftKings",
 "stake": 100,
 "toPay": 167.57,
-"result": "pending",
-"start": "2026-12-28T14:00:00-05:00"
+"result": "win",
+"start": "2026-12-28T14:00:00-05:00",
+"final": "Wild 4, Golden Knights 3 (OT)"
 }
 ]
 }

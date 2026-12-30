@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T22:57:25+00:00",
+"updated": "2026-12-30T23:39:29+00:00",
 "cashed": [],
 "rungs": [
 {
@@ -867,13 +867,14 @@
 "date": "2026-12-30",
 "sport": "NCAAF",
 "selection": "Louisville/Auburn Under 50.5",
-"event": "Louisville vs Auburn (Gator Bowl)",
+"event": "Louisville vs Auburn (Gator Bowl), Wed 11:30 AM ET",
 "odds": -105,
 "book": "DraftKings",
 "stake": 375.36,
 "toPay": 732.84,
-"result": "pending",
-"start": "2026-12-30T11:30:00-05:00"
+"result": "loss",
+"start": "2026-12-30T11:30:00-05:00",
+"final": "Auburn 61, Louisville 17 (78 total)"
 }
 ]
 }
